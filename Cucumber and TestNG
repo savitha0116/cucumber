@@ -1,0 +1,21 @@
+Cucumber:
+    A BDD (Behavior Driven Development) tool
+    Uses Gherkin language (Given/When/Then)
+    Bridges the gap between technical and non-technical stakeholders
+Key Features
+   Feature files written in plain English
+   Step definitions map Gherkin steps to code
+   Improves collaboration and readability
+   Living documentation
+
+TestNG:
+   A testing framework used to design, organize, and run automated tests.
+   Inspired by JUnit, built for unit, integration, and functional testing.
+
+Key Features
+    Annotations like @Test, @BeforeSuite, @AfterMethod
+    Test grouping & prioritization
+    Parallel execution
+    Data-driven testing (@DataProvider)
+    Dependency management
+    Detailed HTML reports
