@@ -1,0 +1,9 @@
+Given:
+  Describes the initial state of the system
+  Sets up the context before an action is performed
+When:
+  Describes the action performed by the user
+  Triggers the behavior to be tested
+Then:
+  Describes the expected result
+  Validates the system behavior
